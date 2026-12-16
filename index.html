@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#18251f">
+  <title>دعوة فرحنا</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="glow glow-one"></div><div class="glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#">ليلتنا</a>
+    <button class="music-toggle" id="musicToggle" type="button" aria-label="تشغيل الموسيقى">
+      <span class="music-icon">♫</span><span id="musicLabel">شغّل الأغنية</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="ornament">✦　❀　✦</div>
+      <p class="eyebrow">بكل الحب والفرحة</p>
+      <h1>يسعدنا دعوتكم<br><span>لمشاركتنا أجمل ليلة</span></h1>
+      <div class="names">
+        <span>العريس</span><b>&</b><span>العروسة</span>
+      </div>
+      <p class="intro">وجودكم هو أجمل هدية، وفرحتنا تكمل بيكم.</p>
+
+      <div class="countdown-wrap" aria-live="polite">
+        <p class="countdown-title">فاضل على فرحتنا</p>
+        <div class="countdown" id="countdown">
+          <div class="count-box"><strong id="days">--</strong><span>يوم</span></div>
+          <div class="count-box"><strong id="hours">--</strong><span>ساعة</span></div>
+          <div class="count-box"><strong id="minutes">--</strong><span>دقيقة</span></div>
+          <div class="count-box"><strong id="seconds">--</strong><span>ثانية</span></div>
+        </div>
+        <p class="countdown-note" id="countdownNote">الجمعة 18 ديسمبر 2026 – الساعة 8 مساءً</p>
+      </div>
+      <a class="scroll-link" href="#details">اكتشفوا التفاصيل <span>↓</span></a>
+    </section>
+
+    <section class="details" id="details">
+      <div class="section-mark">✧</div>
+      <p class="eyebrow">احفظوا الموعد</p>
+      <h2>مستنيينكم تشاركونا فرحتنا</h2>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-icon">♡</div>
+          <h3>التاريخ</h3>
+          <p>يوم الجمعة</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon">◷</div>
+          <h3>الميعاد</h3>
+          <p>الساعة 8 مساءً</p>
+        </article>
+        <article class="info-card">
+          <div class="info-icon">⌖</div>
+          <h3>المكان</h3>
+          <p>يُضاف اسم القاعة والعنوان هنا</p>
+        </article>
+      </div>
+      <p class="closing">في انتظاركم… علشان نفرح سوا ❤️</p>
+    </section>
+  </main>
+
+  <footer>صُممت بكل حب لمشاركة أجمل اللحظات</footer>
+  <audio id="weddingSong" preload="metadata" loop>
+    <source src="assets/sawa-sawa-bahaa-sultan.mp3" type="audio/mpeg">
+  </audio>
+  <script src="js/script.js"></script>
+</body>
+</html>
